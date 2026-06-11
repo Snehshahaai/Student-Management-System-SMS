@@ -1,16 +1,16 @@
 
-# name = input("Enter the Name:")
-# f = open("name.txt","a")
-# f.write(f"{name}\n")
-# print("Name Saved Succesfully")
-# f.close()
+name = input("Enter the Name:")
+f = open("name.txt","a")
+f.write(f"{name}\n")
+print("Name Saved Succesfully")
+f.close()
 
-# with open("name.txt","r") as f:
-#     data = f.readlines()
-# count = 1
-# for items in data:
-#     print(f"Students {count}:", items.strip())
-#     count += 1
+with open("name.txt","r") as f:
+    data = f.readlines()
+count = 1
+for items in data:
+    print(f"Students {count}:", items.strip())
+    count += 1
     
 student_id = int(input("Enter the ID: "))
 student_name = input("Enter the Name: ")
